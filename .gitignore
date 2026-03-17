@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Data / outputs (project-specific)
+Processed_Data/
+result/
+tempModel/
+current,temp/
+acoustic/
+vibration/
+
+# Training artifacts
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.tfevents*
+wandb/
+runs/
+logs/
